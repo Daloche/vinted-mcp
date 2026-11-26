@@ -1,0 +1,28 @@
+{
+  "name": "vinted-mcp",
+  "version": "2.0.0",
+  "description": "Serveur MCP Vinted : analyse de prix et gestion de stock",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "bin": {
+    "vinted-mcp": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.js",
+    "src"
+  ]
+}
