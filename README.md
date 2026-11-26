@@ -59,3 +59,7 @@ Variables optionnelles : `VINTED_DOMAIN` (défaut `www.vinted.fr`), `VINTED_STOC
 Projet personnel, non officiel, sans aucun lien avec Vinted ni approbation de sa part.
 Vinted est une marque de son propriétaire. Tu es responsable du respect des conditions
 d'utilisation du site.
+
+## Licence
+
+[MIT](LICENSE)
